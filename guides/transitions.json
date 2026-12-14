@@ -1,0 +1,238 @@
+{
+ "title": "Transitions",
+ "format": "16:9",
+ "card": 1,
+ "plan": "A02+M08:2.6 \u2192 T01 \u2192 A01+M05:2.6 \u2192 T02 \u2192 A02+M03:2.6 \u2192 T03 \u2192 A07+M01:2.6 \u2192 T04 \u2192 A02+M19:2.6 \u2192 T05 \u2192 A07+M08:2.6 \u2192 T06 \u2192 A02+M08:2.6 \u2192 T07 \u2192 A01+M05:2.6 \u2192 T08 \u2192 A02+M03:2.6 \u2192 T09 \u2192 A07+M01:2.6 \u2192 T10 \u2192 A02+M19:2.6 \u2192 T11 \u2192 A07+M08:2.6 \u2192 T12 \u2192 A02+M08:2.6 \u2192 T13 \u2192 A01+M05:2.6 \u2192 T14 \u2192 A02+M03:2.6 \u2192 T15 \u2192 A07+M01:2.6 \u2192 T16 \u2192 A02+M19:2.6 \u2192 T17 \u2192 A07+M08:2.6 \u2192 T18 \u2192 A02+M08:2.6",
+ "shots": [
+  {
+   "set": "main"
+  },
+  {
+   "set": "b"
+  },
+  {
+   "set": "main"
+  },
+  {
+   "set": "b"
+  },
+  {
+   "set": "main"
+  },
+  {
+   "set": "b"
+  },
+  {
+   "set": "main"
+  },
+  {
+   "set": "b"
+  },
+  {
+   "set": "main"
+  },
+  {
+   "set": "b"
+  },
+  {
+   "set": "main"
+  },
+  {
+   "set": "b"
+  },
+  {
+   "set": "main"
+  },
+  {
+   "set": "b"
+  },
+  {
+   "set": "main"
+  },
+  {
+   "set": "b"
+  },
+  {
+   "set": "main"
+  },
+  {
+   "set": "b"
+  },
+  {
+   "set": "main"
+  }
+ ],
+ "sets": {
+  "main": {},
+  "b": {
+   "card": 14
+  }
+ },
+ "atmos": null,
+ "fadeIn": 0.4,
+ "fadeOut": 0.6,
+ "texts": [
+  {
+   "type": "title",
+   "t0": 1.55,
+   "t1": 3.65,
+   "text": "T01 \u00b7 CUT",
+   "sub": "Default. Cut on motion.",
+   "pos": "top",
+   "size": 84
+  },
+  {
+   "type": "title",
+   "t0": 4.15,
+   "t1": 6.25,
+   "text": "T02 \u00b7 DISSOLVE",
+   "sub": "Time passing, soft scene change",
+   "pos": "top",
+   "size": 84
+  },
+  {
+   "type": "title",
+   "t0": 6.75,
+   "t1": 8.85,
+   "text": "T03 \u00b7 DIP TO WHITE",
+   "sub": "Memory, heat, bleached looks",
+   "pos": "top",
+   "size": 84
+  },
+  {
+   "type": "title",
+   "t0": 9.35,
+   "t1": 11.45,
+   "text": "T04 \u00b7 DIP TO BLACK",
+   "sub": "Chapter end, night, endings",
+   "pos": "top",
+   "size": 84
+  },
+  {
+   "type": "title",
+   "t0": 11.95,
+   "t1": 14.05,
+   "text": "T05 \u00b7 WHIP BLUR",
+   "sub": "Pairs with M18, energy",
+   "pos": "top",
+   "size": 84
+  },
+  {
+   "type": "title",
+   "t0": 14.55,
+   "t1": 16.65,
+   "text": "T06 \u00b7 LUMA WIPE",
+   "sub": "Light reveals the next scene",
+   "pos": "top",
+   "size": 84
+  },
+  {
+   "type": "title",
+   "t0": 17.15,
+   "t1": 19.25,
+   "text": "T07 \u00b7 SOFT LINEAR WIPE",
+   "sub": "Keep-the-direction scene changes",
+   "pos": "top",
+   "size": 84
+  },
+  {
+   "type": "title",
+   "t0": 19.75,
+   "t1": 21.85,
+   "text": "T08 \u00b7 IRIS",
+   "sub": "Storybook, focus on one point",
+   "pos": "top",
+   "size": 84
+  },
+  {
+   "type": "title",
+   "t0": 22.35,
+   "t1": 24.45,
+   "text": "T09 \u00b7 ZOOM-THROUGH",
+   "sub": "Push into the next world",
+   "pos": "top",
+   "size": 84
+  },
+  {
+   "type": "title",
+   "t0": 24.95,
+   "t1": 27.05,
+   "text": "T10 \u00b7 INK BLEED",
+   "sub": "Ink and paper looks",
+   "pos": "top",
+   "size": 84
+  },
+  {
+   "type": "title",
+   "t0": 27.55,
+   "t1": 29.65,
+   "text": "T11 \u00b7 PAPER TEAR",
+   "sub": "Cut-paper looks, timelines",
+   "pos": "top",
+   "size": 84
+  },
+  {
+   "type": "title",
+   "t0": 30.15,
+   "t1": 32.25,
+   "text": "T12 \u00b7 LIGHT LEAK",
+   "sub": "Warm memory, film feel",
+   "pos": "top",
+   "size": 84
+  },
+  {
+   "type": "title",
+   "t0": 32.75,
+   "t1": 34.85,
+   "text": "T13 \u00b7 GLITCH SPLIT",
+   "sub": "Tech, city, sparingly",
+   "pos": "top",
+   "size": 84
+  },
+  {
+   "type": "title",
+   "t0": 35.35,
+   "t1": 37.45,
+   "text": "T14 \u00b7 PUSH SLIDE",
+   "sub": "Lists, chapters, explainers",
+   "pos": "top",
+   "size": 84
+  },
+  {
+   "type": "title",
+   "t0": 37.95,
+   "t1": 40.05,
+   "text": "T15 \u00b7 MATCH CUT",
+   "sub": "Same shape or position across two scenes",
+   "pos": "top",
+   "size": 84
+  },
+  {
+   "type": "title",
+   "t0": 40.55,
+   "t1": 42.65,
+   "text": "T16 \u00b7 BLOOM FLASH",
+   "sub": "Sun, revelation, faith",
+   "pos": "top",
+   "size": 84
+  },
+  {
+   "type": "title",
+   "t0": 43.15,
+   "t1": 45.25,
+   "text": "T17 \u00b7 WIPE PLATE (B11)",
+   "sub": "Foreground object hides the cut",
+   "pos": "top",
+   "size": 84
+  },
+  {
+   "type": "title",
+   "t0": 45.75,
+   "t1": 47.85,
+   "text": "T18 \u00b7 ROLL TWIST",
+   "sub": "Pairs with M23, dreams",
+   "pos": "top",
+   "size": 84
+  }
+ ]
+}

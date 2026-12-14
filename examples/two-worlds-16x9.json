@@ -1,0 +1,37 @@
+{
+ "title": "Two worlds",
+ "format": "16:9",
+ "card": 1,
+ "plan": "A01+M01:5 \u2192 A02+M13:4 \u2192 T12 \u2192 A01+M07:5 \u2192 rest \u2192 A02+M08:4 \u2192 T04 \u2192 P10",
+ "shots": [
+  {
+   "set": "main"
+  },
+  {
+   "set": "main"
+  },
+  {
+   "set": "snow"
+  },
+  {
+   "set": "snow"
+  },
+  {
+   "set": "snow"
+  },
+  {
+   "set": "snow"
+  },
+  {
+   "set": "snow"
+  },
+  {
+   "set": "snow"
+  }
+ ],
+ "sets": {
+  "snow": {
+   "card": 14
+  }
+ }
+}

@@ -1,0 +1,996 @@
+{
+  "_doc": "Camera library codes. Angles A, moves M, B-roll B, transitions T, batches P. len = [min,max] seconds. kind for moves: main | small (a small extra may ride on a main move) | none. Numeric defaults live in kit/camera.js; this file is for planning, linting and docs.",
+  "angles": {
+    "A01": {
+      "name": "Extreme wide",
+      "what": "Subject is tiny inside a big landscape.",
+      "use": "Openers, scale, sense of place",
+      "len": [
+        4,
+        8
+      ]
+    },
+    "A02": {
+      "name": "Wide / establishing",
+      "what": "Whole subject plus its surroundings.",
+      "use": "Setting the scene, new location",
+      "len": [
+        3,
+        6
+      ]
+    },
+    "A03": {
+      "name": "Medium",
+      "what": "Subject from the waist up.",
+      "use": "Action, explaining, talking",
+      "len": [
+        2,
+        5
+      ]
+    },
+    "A04": {
+      "name": "Close-up",
+      "what": "A face or one object fills the frame.",
+      "use": "Emotion, the key detail",
+      "len": [
+        2,
+        4
+      ]
+    },
+    "A05": {
+      "name": "Extreme close-up",
+      "what": "Eyes, a texture, a tiny part.",
+      "use": "Tension, craft, surprise",
+      "len": [
+        1,
+        3
+      ]
+    },
+    "A06": {
+      "name": "Bird's-eye",
+      "what": "Camera points straight down.",
+      "use": "Maps, patterns, overviews",
+      "len": [
+        3,
+        6
+      ]
+    },
+    "A07": {
+      "name": "High angle",
+      "what": "Camera above, looking down.",
+      "use": "Subject feels small or alone",
+      "len": [
+        2,
+        5
+      ]
+    },
+    "A08": {
+      "name": "Eye level",
+      "what": "Camera at the subject's eye height.",
+      "use": "Neutral, honest, explainers",
+      "len": [
+        2,
+        5
+      ]
+    },
+    "A09": {
+      "name": "Low angle",
+      "what": "Camera below, looking up.",
+      "use": "Power, awe, heroes",
+      "len": [
+        2,
+        5
+      ]
+    },
+    "A10": {
+      "name": "Worm's-eye",
+      "what": "Camera on the ground, steep up.",
+      "use": "Giants, towers, huge scale",
+      "len": [
+        2,
+        4
+      ]
+    },
+    "A11": {
+      "name": "Dutch tilt",
+      "what": "Horizon tilted 10-25 degrees.",
+      "use": "Unease, chaos, dreams",
+      "len": [
+        1,
+        3
+      ]
+    },
+    "A12": {
+      "name": "Over-the-shoulder",
+      "what": "Behind one subject, looking past them.",
+      "use": "Conversations, what they see",
+      "len": [
+        2,
+        4
+      ]
+    },
+    "A13": {
+      "name": "Point of view",
+      "what": "Through the subject's own eyes.",
+      "use": "Immersion, first-person moments",
+      "len": [
+        2,
+        5
+      ]
+    },
+    "A14": {
+      "name": "Isometric",
+      "what": "No perspective, angled from above.",
+      "use": "Systems, diagrams, dioramas",
+      "len": [
+        3,
+        8
+      ]
+    }
+  },
+  "moves": {
+    "M01": {
+      "name": "Pan",
+      "what": "Camera turns left or right on the spot.",
+      "use": "Surveying a place, following action",
+      "len": [
+        3,
+        6
+      ],
+      "kind": "main",
+      "directional": true
+    },
+    "M02": {
+      "name": "Tilt",
+      "what": "Camera turns up or down on the spot.",
+      "use": "Revealing height, top to bottom",
+      "len": [
+        2,
+        5
+      ],
+      "kind": "small"
+    },
+    "M03": {
+      "name": "Dolly in",
+      "what": "Camera travels toward the subject.",
+      "use": "Focus, emotion, look at this",
+      "len": [
+        3,
+        6
+      ],
+      "kind": "main"
+    },
+    "M04": {
+      "name": "Dolly out",
+      "what": "Camera travels away from the subject.",
+      "use": "Revealing context, endings",
+      "len": [
+        3,
+        6
+      ],
+      "kind": "main"
+    },
+    "M05": {
+      "name": "Truck",
+      "what": "Camera slides sideways, parallel to the scene.",
+      "use": "Parallax, walking past things",
+      "len": [
+        3,
+        6
+      ],
+      "kind": "main",
+      "directional": true
+    },
+    "M06": {
+      "name": "Pedestal / boom",
+      "what": "Camera rises or drops straight up or down.",
+      "use": "Rising over a wall or a crowd",
+      "len": [
+        2,
+        5
+      ],
+      "kind": "main"
+    },
+    "M07": {
+      "name": "Crane / jib",
+      "what": "Camera sweeps in an arc, up or down.",
+      "use": "Grand openings and endings",
+      "len": [
+        4,
+        8
+      ],
+      "kind": "main"
+    },
+    "M08": {
+      "name": "Orbit",
+      "what": "Camera circles around the subject.",
+      "use": "Hero moments, showing 3D shape",
+      "len": [
+        4,
+        8
+      ],
+      "kind": "main",
+      "directional": true
+    },
+    "M09": {
+      "name": "Turntable",
+      "what": "Object spins, camera stays still.",
+      "use": "Explaining an object, products",
+      "len": [
+        4,
+        8
+      ],
+      "kind": "main",
+      "directional": true
+    },
+    "M10": {
+      "name": "Zoom",
+      "what": "Lens gets tighter, camera doesn't move.",
+      "use": "Quick emphasis, documentary feel",
+      "len": [
+        1,
+        3
+      ],
+      "kind": "small"
+    },
+    "M11": {
+      "name": "Dolly zoom",
+      "what": "Dolly in while zooming out, or the reverse.",
+      "use": "Shock, realisation, vertigo",
+      "len": [
+        2,
+        3
+      ],
+      "kind": "main"
+    },
+    "M12": {
+      "name": "Rack focus",
+      "what": "Focus shifts from near to far.",
+      "use": "Moving attention between two things",
+      "len": [
+        1,
+        3
+      ],
+      "kind": "small"
+    },
+    "M13": {
+      "name": "Follow",
+      "what": "Camera moves behind or beside the subject.",
+      "use": "Journeys, chases, travel",
+      "len": [
+        3,
+        8
+      ],
+      "kind": "main",
+      "directional": true
+    },
+    "M14": {
+      "name": "Lead",
+      "what": "Camera moves backward ahead of the subject.",
+      "use": "Walking toward the viewer",
+      "len": [
+        3,
+        6
+      ],
+      "kind": "main"
+    },
+    "M15": {
+      "name": "Flythrough",
+      "what": "Camera flies along a curved path through the scene.",
+      "use": "Title sequences, tours",
+      "len": [
+        5,
+        12
+      ],
+      "kind": "main",
+      "directional": true
+    },
+    "M16": {
+      "name": "Foreground reveal",
+      "what": "Camera slides past an object to reveal the shot.",
+      "use": "Hidden cuts, surprises",
+      "len": [
+        2,
+        4
+      ],
+      "kind": "main",
+      "directional": true
+    },
+    "M17": {
+      "name": "Handheld drift",
+      "what": "Small random shake added to any move.",
+      "use": "Realism, tension, documentary",
+      "len": [
+        0.5,
+        60
+      ],
+      "kind": "small"
+    },
+    "M18": {
+      "name": "Whip pan",
+      "what": "Very fast pan with motion blur.",
+      "use": "Energy, jump to a new scene",
+      "len": [
+        0.3,
+        1
+      ],
+      "kind": "main",
+      "directional": true
+    },
+    "M19": {
+      "name": "Spiral rise",
+      "what": "Orbit and rise at the same time.",
+      "use": "Big finales, the whole picture",
+      "len": [
+        5,
+        10
+      ],
+      "kind": "main",
+      "directional": true
+    },
+    "M20": {
+      "name": "Parallax slide",
+      "what": "Flat layers slide at different speeds.",
+      "use": "Paper and flat styles, photos",
+      "len": [
+        3,
+        6
+      ],
+      "kind": "main",
+      "directional": true
+    },
+    "M21": {
+      "name": "Locked-off",
+      "what": "No camera movement at all.",
+      "use": "Let action play, rest the eye",
+      "len": [
+        2,
+        6
+      ],
+      "kind": "none"
+    },
+    "M22": {
+      "name": "Top-down drop",
+      "what": "From straight above, swing down to eye level.",
+      "use": "Arriving in a place",
+      "len": [
+        3,
+        5
+      ],
+      "kind": "main"
+    },
+    "M23": {
+      "name": "Roll",
+      "what": "Camera rotates around its own lens.",
+      "use": "Dreams, transitions, disorientation",
+      "len": [
+        1,
+        2
+      ],
+      "kind": "small"
+    }
+  },
+  "broll": {
+    "B01": {
+      "name": "Detail insert",
+      "what": "Close on one small thing that matters.",
+      "use": "Proof, clues, emphasis",
+      "len": [
+        1,
+        3
+      ],
+      "shot": "A04+M03"
+    },
+    "B02": {
+      "name": "Pattern / texture",
+      "what": "Repeating surface: leaves, tiles, fabric.",
+      "use": "Mood, rhythm, cutaways",
+      "len": [
+        2,
+        3
+      ],
+      "shot": "A06+M05"
+    },
+    "B03": {
+      "name": "Aerial pass",
+      "what": "Drone-style high pass over land.",
+      "use": "Location, scale, travel",
+      "len": [
+        3,
+        6
+      ],
+      "shot": "A07+M15"
+    },
+    "B04": {
+      "name": "Object cutaway",
+      "what": "One prop or tool shown on its own.",
+      "use": "Explaining a thing, chapters",
+      "len": [
+        2,
+        3
+      ],
+      "shot": "A08+M09"
+    },
+    "B05": {
+      "name": "Time-lapse",
+      "what": "Light, shadows or sky sweep fast.",
+      "use": "Time passing, day to night",
+      "len": [
+        2,
+        4
+      ],
+      "shot": "A02+M21"
+    },
+    "B06": {
+      "name": "Ambient loop",
+      "what": "Water, smoke, wind or leaves, looping.",
+      "use": "Breathing room, under narration",
+      "len": [
+        3,
+        6
+      ],
+      "shot": "A02+M21"
+    },
+    "B07": {
+      "name": "Hands at work",
+      "what": "Hands doing one step of a process.",
+      "use": "How things are made",
+      "len": [
+        2,
+        4
+      ],
+      "shot": "A03+M17"
+    },
+    "B08": {
+      "name": "Silhouette",
+      "what": "Dark figure against a bright sun or window.",
+      "use": "Mood, faith, endings",
+      "len": [
+        2,
+        4
+      ],
+      "shot": "A09+M21"
+    },
+    "B09": {
+      "name": "Map & route",
+      "what": "A line draws across a map to a pin.",
+      "use": "Journeys, history, where",
+      "len": [
+        3,
+        5
+      ],
+      "shot": "A06+M06"
+    },
+    "B10": {
+      "name": "Data overlay",
+      "what": "A chart or number sits on the scene.",
+      "use": "Facts, comparisons",
+      "len": [
+        3,
+        5
+      ],
+      "shot": "A02+M21"
+    },
+    "B11": {
+      "name": "Wipe plate",
+      "what": "Foreground object crosses the frame to cut.",
+      "use": "Hidden scene changes",
+      "len": [
+        0.5,
+        1
+      ],
+      "shot": "A03+M16"
+    },
+    "B12": {
+      "name": "Atmosphere",
+      "what": "Dust, rain, fireflies or snow drifting.",
+      "use": "Depth and texture on any shot",
+      "len": [
+        0.5,
+        60
+      ],
+      "layer": true
+    },
+    "B13": {
+      "name": "Before -> after",
+      "what": "Same frame, something changed.",
+      "use": "Results, change over time",
+      "len": [
+        2,
+        4
+      ],
+      "shot": "A02+M21"
+    },
+    "B14": {
+      "name": "Title plate",
+      "what": "Text card on a calm scene.",
+      "use": "Chapter titles, quotes, end card",
+      "len": [
+        2,
+        4
+      ],
+      "shot": "A02+M21"
+    }
+  },
+  "transitions": {
+    "T01": {
+      "name": "Cut",
+      "dur": 0,
+      "use": "Default. Cut on motion.",
+      "fits": "all"
+    },
+    "T02": {
+      "name": "Dissolve",
+      "dur": 0.8,
+      "use": "Time passing, soft scene change",
+      "fits": "all"
+    },
+    "T03": {
+      "name": "Dip to white",
+      "dur": 1.0,
+      "use": "Memory, heat, bleached looks",
+      "fits": [
+        0,
+        5,
+        7,
+        9,
+        11,
+        12,
+        13
+      ]
+    },
+    "T04": {
+      "name": "Dip to black",
+      "dur": 1.2,
+      "use": "Chapter end, night, endings",
+      "fits": "all"
+    },
+    "T05": {
+      "name": "Whip blur",
+      "dur": 0.5,
+      "use": "Pairs with M18, energy",
+      "fits": "all"
+    },
+    "T06": {
+      "name": "Luma wipe",
+      "dur": 1.0,
+      "use": "Light reveals the next scene",
+      "fits": [
+        0,
+        2,
+        5,
+        14,
+        17,
+        18
+      ]
+    },
+    "T07": {
+      "name": "Soft linear wipe",
+      "dur": 0.7,
+      "use": "Keep-the-direction scene changes",
+      "fits": "all"
+    },
+    "T08": {
+      "name": "Iris",
+      "dur": 0.9,
+      "use": "Storybook, focus on one point",
+      "fits": [
+        3,
+        9,
+        15
+      ]
+    },
+    "T09": {
+      "name": "Zoom-through",
+      "dur": 0.6,
+      "use": "Push into the next world",
+      "fits": [
+        4,
+        12,
+        16,
+        18
+      ]
+    },
+    "T10": {
+      "name": "Ink bleed",
+      "dur": 1.1,
+      "use": "Ink and paper looks",
+      "fits": [
+        3,
+        9,
+        15,
+        16
+      ]
+    },
+    "T11": {
+      "name": "Paper tear",
+      "dur": 0.9,
+      "use": "Cut-paper looks, timelines",
+      "fits": [
+        9,
+        15
+      ]
+    },
+    "T12": {
+      "name": "Light leak",
+      "dur": 0.9,
+      "use": "Warm memory, film feel",
+      "fits": [
+        1,
+        2,
+        5,
+        9,
+        17,
+        18
+      ]
+    },
+    "T13": {
+      "name": "Glitch split",
+      "dur": 0.4,
+      "use": "Tech, city, sparingly",
+      "fits": [
+        4,
+        12,
+        16
+      ]
+    },
+    "T14": {
+      "name": "Push slide",
+      "dur": 0.6,
+      "use": "Lists, chapters, explainers",
+      "fits": [
+        8,
+        11,
+        13,
+        16
+      ]
+    },
+    "T15": {
+      "name": "Match cut",
+      "dur": 0,
+      "use": "Same shape or position across two scenes",
+      "fits": "all"
+    },
+    "T16": {
+      "name": "Bloom flash",
+      "dur": 0.7,
+      "use": "Sun, revelation, faith",
+      "fits": [
+        0,
+        5,
+        14,
+        17,
+        18
+      ]
+    },
+    "T17": {
+      "name": "Wipe plate (B11)",
+      "dur": 0.8,
+      "use": "Foreground object hides the cut",
+      "fits": "all"
+    },
+    "T18": {
+      "name": "Roll twist",
+      "dur": 0.8,
+      "use": "Pairs with M23, dreams",
+      "fits": [
+        3,
+        4,
+        12,
+        15
+      ]
+    }
+  },
+  "batches": {
+    "P01": {
+      "name": "Grand opener",
+      "len": 10,
+      "what": "Start big, then come in close.",
+      "steps": [
+        [
+          "A01+M07",
+          4
+        ],
+        [
+          "A02+M03",
+          3
+        ],
+        [
+          "A03+M21",
+          3
+        ]
+      ],
+      "fits": [
+        1,
+        7,
+        10,
+        14,
+        17
+      ]
+    },
+    "P02": {
+      "name": "Arrival",
+      "len": 8,
+      "what": "Fly in from above and land in the story.",
+      "steps": [
+        [
+          "B03",
+          3
+        ],
+        [
+          "A06+M22",
+          3
+        ],
+        [
+          "A08+M13",
+          2
+        ]
+      ],
+      "fits": [
+        1,
+        7,
+        8,
+        13
+      ]
+    },
+    "P03": {
+      "name": "Hero object",
+      "len": 9,
+      "what": "Show the whole thing, then the part that matters.",
+      "steps": [
+        [
+          "A08+M08",
+          4
+        ],
+        [
+          "A04+M12",
+          2
+        ],
+        [
+          "B01",
+          3
+        ]
+      ],
+      "fits": [
+        6,
+        11,
+        12,
+        13,
+        16
+      ]
+    },
+    "P04": {
+      "name": "How it works",
+      "len": 12,
+      "what": "Spin it, push in, explain with numbers, pull back.",
+      "steps": [
+        [
+          "A14+M09",
+          4
+        ],
+        [
+          "A03+M03",
+          3
+        ],
+        [
+          "B10",
+          3
+        ],
+        [
+          "A02+M04",
+          2
+        ]
+      ],
+      "fits": [
+        6,
+        11,
+        13,
+        16
+      ]
+    },
+    "P05": {
+      "name": "Emotional beat",
+      "len": 8,
+      "what": "Slow and close, then a quiet image.",
+      "steps": [
+        [
+          "A03+M03",
+          4
+        ],
+        [
+          "A04+M12",
+          2
+        ],
+        [
+          "B08",
+          2
+        ]
+      ],
+      "fits": [
+        2,
+        5,
+        9,
+        14
+      ]
+    },
+    "P06": {
+      "name": "Journey montage",
+      "len": 12,
+      "what": "Keep moving the same way across four places.",
+      "steps": [
+        [
+          "A01+M05",
+          3
+        ],
+        [
+          "A02+M13",
+          3
+        ],
+        [
+          "B09",
+          3
+        ],
+        [
+          "A07+M01",
+          3
+        ]
+      ],
+      "fits": [
+        1,
+        7,
+        10,
+        17
+      ]
+    },
+    "P07": {
+      "name": "Mystery reveal",
+      "len": 9,
+      "what": "Hide it, then tilt up to something strange.",
+      "steps": [
+        [
+          "A09+M16",
+          3
+        ],
+        [
+          "A09+M02",
+          3
+        ],
+        [
+          "A11+M17",
+          3
+        ]
+      ],
+      "fits": [
+        4,
+        5,
+        18
+      ]
+    },
+    "P08": {
+      "name": "Scale shock",
+      "len": 7,
+      "what": "Start close, then show how huge it really is.",
+      "steps": [
+        [
+          "A04+M21",
+          2
+        ],
+        [
+          "A04+M11",
+          3
+        ],
+        [
+          "A06+M06",
+          2
+        ]
+      ],
+      "fits": [
+        3,
+        10,
+        13
+      ]
+    },
+    "P09": {
+      "name": "B-roll cutaways",
+      "len": 8,
+      "what": "Four short inserts to sit under narration.",
+      "steps": [
+        [
+          "B01",
+          2
+        ],
+        [
+          "B02",
+          2
+        ],
+        [
+          "B07",
+          2
+        ],
+        [
+          "B06",
+          2
+        ]
+      ],
+      "fits": "all"
+    },
+    "P10": {
+      "name": "Ending",
+      "len": 10,
+      "what": "Pull back and rise, then the end card.",
+      "steps": [
+        [
+          "A03+M04",
+          4
+        ],
+        [
+          "A02+M19",
+          4
+        ],
+        [
+          "B14",
+          2
+        ]
+      ],
+      "fits": "all"
+    },
+    "P11": {
+      "name": "Title sequence",
+      "len": 8,
+      "what": "Fly through, whip to the title.",
+      "steps": [
+        [
+          "A02+M15",
+          5
+        ],
+        [
+          "A02+M18",
+          1
+        ],
+        [
+          "B14",
+          2
+        ]
+      ],
+      "fits": [
+        4,
+        16,
+        18
+      ]
+    },
+    "P12": {
+      "name": "Paper story",
+      "len": 8,
+      "what": "Flat layers drifting, time passing, a wipe out.",
+      "steps": [
+        [
+          "A08+M20",
+          4
+        ],
+        [
+          "B05",
+          3
+        ],
+        [
+          "B11",
+          1
+        ]
+      ],
+      "fits": [
+        3,
+        9,
+        15
+      ]
+    }
+  },
+  "rules": [
+    "One main move per shot; add at most one small extra (M02, M10, M12, M17, M23).",
+    "Ease in and out. Only whip pans and crash cuts start at full speed.",
+    "Keep the direction: if one shot moves right, the next keeps moving right.",
+    "Cut on motion: end a move while it is still moving, start the next already moving.",
+    "Speed sets the mood: slow drifts calm, fast pushes and whips urgent.",
+    "Rest the eye: after three or four moving shots, use M21 or a B-roll insert.",
+    "Don't cross the line: with two people, keep the camera on one side.",
+    "Mind the length: most shots 2-6 s; openers and endings can run longer."
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "title": "Vesak",
+  "format": "16:9",
+  "card": 18,
+  "palette": "card18",
+  "plan": "Card 18 · P11 → P07 → rest → P10",
+  "broll": {"B14": {"text": "VESAK", "sub": "Lanterns of the full moon"}}
+}

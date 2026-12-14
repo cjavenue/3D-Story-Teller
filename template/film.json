@@ -1,0 +1,16 @@
+{
+  "title": "Tea Country",
+  "subtitle": "How a leaf becomes a cup",
+  "format": "16:9",
+  "card": 7,
+  "palette": "card07",
+  "plan": "Card 7 · P01 → P09 → P10",
+  "atmos": "auto",
+  "captions": [
+    {"t0": 0.6, "t1": 4.2, "text": "Mist sits on the hills until mid-morning."},
+    {"t0": 4.4, "t1": 9.6, "text": "The rows follow the slope, so rain runs slowly."}
+  ],
+  "texts": [
+    {"type": "title", "t0": 1.0, "t1": 3.8, "text": "TEA COUNTRY", "sub": "Card 7 · Tea Terrace", "pos": "top"}
+  ]
+}
