@@ -39,6 +39,7 @@ node tests/run.mjs          # unit checks: rig, planner, palettes, data (no brow
 | Angles A01–A14, moves M01–M23, B-roll B01–B14, batches P01–P12, rules | `data/camera_library.json` · `references/camera.md` |
 | 18 transitions T01–T18 | `references/transitions.md` |
 | B-roll layers (atmosphere, route map, time-lapse, silhouette, hands, before→after, wipe plate) | `kit/broll.js` · `references/broll.md` |
+| People (cloth that wraps the legs, walk and stair gait) | `kit/person.js` · example `examples/sripada-poya-9x16/` |
 | Safety guards and checks ("unbreakable") | `references/robustness.md` |
 | Film config schema | `references/film-config.md` |
 | Blender pipeline | `blender/st_blender.py` · `references/blender.md` |
@@ -49,6 +50,7 @@ node tests/run.mjs          # unit checks: rig, planner, palettes, data (no brow
 - `kit/plan.js` — code-string planner + mixing-rule linter.
 - `kit/core.js` — Stage: MSAA HDR targets → per-source DOF / tilt-shift / whip blur → transition shader → bloom → grade (ACES, saturation, contrast, lift, highlight roll, vignette, grain) → 2D overlay. Formats 16:9, 9:16, 1:1, 4:5.
 - `kit/world.js` — 19 world presets built from primitives (terrain, rocks, instanced trees/grass, figure and quadruped rigs, houses, lanterns, gears, paper ridges, boats, faceted water, studio cyclorama…). Add your own with `sets.<id>.build(W, THREE)`.
+- `kit/person.js` — people: `W.person({outfit:'saree'|'sarong'|'trousers'|'dress', cloth, skin, hair, scale, lean, stick, shawl})`. Jointed legs (hip, knee, ankle) and arms; skirts are rebuilt every frame to wrap the legs, so no limb shows through the cloth. `p.userData.gait(phase, {climb})` walks (climb 0) or climbs stairs (climb 1) with pelvis bob, sway and yaw, counter-rotating shoulders and arm swing; drive `phase` from distance travelled ÷ `p.userData.stride` (stairs: 2 × step depth) so feet don't slide. `p.userData.pose('stand'|'pray')`. Use it for any human subject; the old `figure()` stays for toy/cel looks.
 - `kit/materials.js` — surface families: facet, clay, stone, gloss, wet, metal, glass, paper, ink, toon (+ ink outline), line (fat-line blueprint), glow.
 - `kit/text.js` — titles, tags with 3D leader lines, captions, data cards, chapter numbers, title plates, all clamped to the focus area.
 - `kit/film.js` — ties it together and exposes the page contract: `DUR`, `READY`, `render(t)`, `EV` (sound cues), `TEXTS()`, `CAMTRACK(fps)`, `EXPORT()`, `CHECK()`, `STATS(t)`, `WARN`, `PLAN`.
