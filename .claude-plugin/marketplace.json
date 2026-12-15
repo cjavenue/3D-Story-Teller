@@ -10,7 +10,7 @@
       "name": "3d-story-teller",
       "source": "./",
       "description": "Style-card driven 3D short films in three.js and Blender.",
-      "version": "2.0.1"
+      "version": "2.1.1"
     }
   ]
 }

@@ -1,6 +1,6 @@
 # Changelog
 
-## 2.0.1 (2026-12-15)
+## 2.1.1 — Install anywhere (2026-12-15)
 - Install for every popular coding agent: `install.sh` / `install.ps1` (16 agents, user or project scope, link or copy, uninstall), INSTALL.md, Claude Code plugin + marketplace manifest, Gemini CLI extension, AGENTS.md / CLAUDE.md / GEMINI.md / Copilot instructions, release workflow that publishes the Claude upload zip.
 
 ## 2.1.0 — People that walk (2026-12-15)
