@@ -4,6 +4,17 @@ Style-card driven 3D short films in **three.js** and **Blender**. Pick one of 19
 
 ![Style cards](guides/style-cards.jpg)
 
+## Install
+```bash
+curl -fsSL https://raw.githubusercontent.com/cjavenue/3D-Story-Teller/main/install.sh | bash      # macOS / Linux
+irm https://raw.githubusercontent.com/cjavenue/3D-Story-Teller/main/install.ps1 | iex           # Windows
+npx skills add cjavenue/3D-Story-Teller                                                         # any skills-compatible agent
+/plugin marketplace add cjavenue/3D-Story-Teller                                                # Claude Code
+gemini extensions install https://github.com/cjavenue/3D-Story-Teller                           # Gemini CLI
+```
+Claude apps, Codex, Copilot, Cursor, Windsurf, Cline, Roo, Goose, Amp, OpenCode, Kiro and more: **[INSTALL.md](INSTALL.md)**.
+
+## Use
 ```bash
 npm install
 node tests/run.mjs                                   # 3,385 unit checks, no browser

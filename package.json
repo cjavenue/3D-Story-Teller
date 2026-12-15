@@ -1,6 +1,6 @@
 {
   "name": "3d-story-teller",
-  "version": "2.1.0",
+  "version": "2.0.1",
   "description": "Style-card driven 3D short films in three.js and Blender: palettes, camera codes, transitions, B-roll and safety checks.",
   "type": "module",
   "private": true,
@@ -22,5 +22,7 @@
   "devDependencies": {
     "playwright-core": "^1.48.0"
   },
-  "engines": { "node": ">=18" }
+  "engines": {
+    "node": ">=18"
+  }
 }
