@@ -89,7 +89,7 @@ Clone into `<folder>/3d-story-teller`, or use `install.sh --agents <name>` / `np
 ## Check it works
 ```bash
 cd ~/.3d-story-teller        # or wherever you installed it
-node tests/run.mjs           # 3385 passed, 0 failed
+node tests/run.mjs           # ends with "0 failed"
 node tools/shotlist.mjs "Card 7 · P01 → P09 → P10"
 ```
 Then ask your agent: *"Use 3d-story-teller: card 7, a 30-second film about tea country."*

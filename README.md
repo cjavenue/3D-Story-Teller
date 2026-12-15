@@ -17,7 +17,7 @@ Claude apps, Codex, Copilot, Cursor, Windsurf, Cline, Roo, Goose, Amp, OpenCode,
 ## Use
 ```bash
 npm install
-node tests/run.mjs                                   # 3,385 unit checks, no browser
+node tests/run.mjs                                   # unit checks, no browser
 node tools/shotlist.mjs "Card 7 · P01 → P09 → P10"   # plan + lint
 node tools/preflight.mjs                             # must say READY
 node tools/sweep.mjs --format 9:16                   # every card, blank/lost-subject check
