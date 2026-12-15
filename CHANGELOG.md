@@ -1,5 +1,13 @@
 # Changelog
 
+## 2.1.0 — People that walk (2026-12-15)
+- **`kit/person.js` / `W.person()`**: jointed person rig (pelvis, spine, hip-knee-ankle legs, shoulder-elbow arms, head with hair and bun) in four outfits: trousers, sarong, saree, dress.
+- **Cloth that wraps the legs:** the skirt is rebuilt on every pose as an envelope around the legs (a lifted knee pushes the saree out, the hem hangs from a lifted foot), with an elliptical waist that hugs the torso. Fixes legs and hands showing through clothes.
+- **Realistic gait:** keyframed hip/knee/ankle curves for level walking and for climbing stairs (blend with `climb`), pelvis bob, lateral sway and yaw, counter-rotating shoulders, arms swinging opposite the legs, forward lean on stairs, walking stick hold. `stride` lets films drive the phase from distance so feet don't slide.
+- **Tests:** `tests/person.mjs` (run by `node tests/run.mjs`) samples 64,426 points on the legs across the whole gait for every skirt outfit and checks none pass through the cloth, that hands stay clear of the skirt, and that the gait loops without jumps.
+- **Palettes:** `sripadaNight`, `sripadaDawn` (card 14 recolours for a moonlit night and a sunrise above the clouds). 37 palettes, 259 looks.
+- **Example:** `examples/sripada-poya-9x16/` — 60 s 9:16 film of a poya-night climb of Sri Pada: three custom worlds, a moon kept at infinity, a scripted sunrise with the peak's shadow on the cloud, and its code-made score (`score.py`).
+
 ## 2.0.0 — 3D-Story-Teller (2026-12-14)
 Renamed from `real-time-3d-bleached-daylight` and rebuilt as a full film kit.
 - **19 style cards** (original Bleached Daylight = card 0, plus cards 1–18 from the style picker), each with a world preset, surface family, first shot, fitting batches, default transition and atmosphere.

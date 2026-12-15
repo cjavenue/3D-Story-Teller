@@ -37,6 +37,9 @@ Plus `tools/palette_check.mjs` (ink/paper ≥ 7:1, accent vs ground, rock vs gro
 - Palettes and data cross-references.
 
 ## Watch-outs (learned the hard way)
+- People: never make a skirt or sarong a rigid cylinder over swinging legs, the thighs and hands poke through. Use `W.person()` (cloth envelope rebuilt per pose; `tests/person.mjs` checks 64k leg samples and the hands every run). Keep the arms slightly out from the body when the outfit has a skirt.
+- Gait speed: drive the gait phase from distance travelled, not from time, or the feet skate.
+- The camera far plane is `max(500, distance × 40)`: a moon or sun disc placed 1,000+ units away is silently clipped. Keep it at a fixed world direction and a fixed distance from the lens (`scene.onBeforeRender`), see the Sri Pada example.
 - `onBeforeCompile` text needs a newline before three.js's `#define`.
 - Import map must map both `three` and `three/addons/`.
 - 1-px `LineSegments` vanish on software rendering: use fat lines (`lineArt`, `LineSegments2`).

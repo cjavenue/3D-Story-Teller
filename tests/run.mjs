@@ -3,6 +3,7 @@ import fs from 'node:fs';
 import { shotCamera, ANGLES, parseCode, layoutShots, activeAt, ease } from '../kit/camera.js';
 import { planShots } from '../kit/plan.js';
 import { WORLD_NAMES } from '../kit/world.js';
+import { personTests } from './person.mjs';
 const rd = (f) => JSON.parse(fs.readFileSync(new URL('../data/' + f, import.meta.url)));
 const LIB = rd('camera_library.json'), STY = rd('styles.json'), PAL = rd('palettes.json');
 let pass = 0, fail = 0;
@@ -42,4 +43,5 @@ ok(activeAt(lay, 3).b && activeAt(lay, 1).b === null, 'transition window is cent
 // data
 for (const c of STY.cards) { ok(PAL.palettes[c.palette], `card ${c.card} palette`); c.alt.forEach((a) => ok(PAL.palettes[a], `card ${c.card} alt ${a}`)); ok(WORLD_NAMES.includes(c.world), `card ${c.card} world`); ok(parseCode(c.firstShot).angle, `card ${c.card} first shot`); }
 for (const [k, b] of Object.entries(LIB.batches)) b.steps.forEach(([code]) => ok(parseCode(code).angle, `${k} step ${code}`));
+personTests(ok);
 console.log(`\n${pass} passed, ${fail} failed`); process.exit(fail ? 1 : 0);

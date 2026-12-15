@@ -20,7 +20,7 @@ Edit `template/film.json` (schema in `references/film-config.md`) or pass overri
 | Folder | |
 |---|---|
 | `data/` | style cards, palettes + transforms, camera library (one source of truth for every tool and both engines) |
-| `kit/` | camera rig, planner, renderer/grade/transitions, worlds, materials, B-roll, text, film engine, Blender export |
+| `kit/` | camera rig, planner, renderer/grade/transitions, worlds, people (`person.js`), materials, B-roll, text, film engine, Blender export |
 | `tools/` | server, stills, video, preflight, shotlist, camtrack, export_scene, readcheck, palette_check, cards_sheet, build_docs |
 | `blender/` | `st_blender.py` — imports the exported world and renders it in Cycles with the exact same camera |
 | `guides/` | `camera-guide.mp4` (every angle, move and transition with its camera path), `camera-guide.html`, `style-cards.jpg`, `transitions.json` |

@@ -299,7 +299,24 @@
       "hero": "#FEE440", "accent": "#F15BB5", "accent2": "#00F5D4", "glow": "#F15BB5",
       "key": ["#FFB8F0", 1.4, [0.0, 0.3, -1.0]], "fill": ["#7A3AC8", "#12042A", 1.1],
       "ink": "#12042A", "paper": "#FFF4FF",
-      "grade": {"expo": 1.05, "sat": 1.1, "contrast": 1.06, "lift": "#08020E", "hi": "#FFE8FA", "hiAmt": 0.2, "vig": 0.3, "bloom": 0.7, "grain": 0.03}}
+      "grade": {"expo": 1.05, "sat": 1.1, "contrast": 1.06, "lift": "#08020E", "hi": "#FFE8FA", "hiAmt": 0.2, "vig": 0.3, "bloom": 0.7, "grain": 0.03}},
+    "sripadaNight": {"name": "Sri Pada Night", "card": 14, "light": "night",
+      "sky": ["#2E3F6E", "#060A1A"], "fog": ["#1A2442", 60, 520],
+      "ground": ["#1B342F", "#24443A", "#142924"], "rock": ["#566377", "#2E3646"],
+      "plant": ["#1C433D", "#28574B", "#14352F"], "water": "#2A3E5E",
+      "hero": "#F2EFE7", "accent": "#FFB25B", "accent2": "#9FC6E8", "glow": "#FFC27A",
+      "key": ["#A9BFF2", 0.75, [-0.35, 0.8, 0.45]], "fill": ["#5A71A6", "#121A2C", 0.95],
+      "ink": "#0B1222", "paper": "#F2F6FF",
+      "grade": {"expo": 1.12, "sat": 0.95, "contrast": 1.05, "lift": "#04070F", "hi": "#FFF1DC", "hiAmt": 0.25, "vig": 0.3, "bloom": 0.45, "grain": 0.025}},
+
+    "sripadaDawn": {"name": "Sri Pada Dawn", "card": 14, "light": "golden",
+      "sky": ["#FFB47E", "#3F5C92"], "fog": ["#D9A894", 80, 700],
+      "ground": ["#334036", "#45523F", "#28342C"], "rock": ["#8A7E70", "#4E4840"],
+      "plant": ["#2F4A3E", "#3E5E4C", "#24382F"], "water": "#6E86AE",
+      "hero": "#F7F3EA", "accent": "#FFB25B", "accent2": "#9FC6E8", "glow": "#FFD7A0",
+      "key": ["#FFC48A", 2.4, [0.9, 0.14, 0.25]], "fill": ["#B6C2E6", "#5A4A5A", 1.05],
+      "ink": "#121C30", "paper": "#FFF7EE",
+      "grade": {"expo": 1.03, "sat": 1.02, "contrast": 1.04, "lift": "#0A0810", "hi": "#FFF4E4", "hiAmt": 0.3, "vig": 0.26, "bloom": 0.3, "grain": 0.02}}
   },
   "transforms": {
     "_doc": "Mood transforms you can stack on any palette: e.g. card07+golden. Applied in OKLab: hue shift of light, sky blend, saturation scale, exposure.",

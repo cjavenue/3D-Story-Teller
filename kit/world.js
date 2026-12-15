@@ -5,6 +5,7 @@
 import * as THREE from 'three';
 import { mergeGeometries } from 'three/addons/utils/BufferGeometryUtils.js';
 import { makeMat, groundSurface, outline, lineArt } from './materials.js';
+import { makePerson } from './person.js';
 
 // ------------------------------------------------------------------ noise
 function h2(x, y, s) { const v = Math.sin(x * 127.1 + y * 311.7 + s * 74.7) * 43758.5453; return v - Math.floor(v); }
@@ -205,6 +206,8 @@ export class World {
     g.userData.arms = arms;
     return g;
   }
+  // jointed person with cloth that wraps the legs and a walking / stair-climbing gait (see kit/person.js)
+  person(o = {}) { return makePerson(this, o); }
   quadruped({ coat, h = 0.62, len = 0.82 } = {}) { // simplified big-cat / deer rig from the original bleached-daylight skill
     const p = this.pal, g = new THREE.Group(), M = this.mat(coat || p.hero), D = this.mat(p.rock[1]);
     const torso = new THREE.Group(); torso.position.y = h; g.add(torso);
