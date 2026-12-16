@@ -513,6 +513,8 @@ const PRESETS = {
     for (let i = 0; i < 3; i++) { const isl = W.rocks(1, { area: 0.01, r: [6 + i * 3, 6 + i * 3], squash: 0.5 }); isl.position.set(-60 + i * 50, -2, -120 - i * 20); }
     W.subjects.hero = subj([0, 0, 0], 1.8, { cy: 1.4, eye: 1.8, heading: Math.PI / 2, vel: [1.2, 0, 0], obj: b, live: (t) => [x(t), 0, 0] });
   },
+  // blank world for fully custom sets: sets.<id> = { world: 'empty', build(W, THREE) {...} } builds nothing first
+  empty(W) { W.h = () => 0; },
   lanterns(W) {
     W.sky({ stars: true }); W.lights(); W.fog(); W.terrain({ amp: 0.02, size: 200, seg: 20 });
     const cols = [W.pal.accent, W.pal.accent2, W.pal.glow, '#FFE6A8'];

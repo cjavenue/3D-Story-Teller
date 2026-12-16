@@ -1,5 +1,8 @@
 # Changelog
 
+## 2.1.2 — Empty world preset (2026-12-16)
+- **`world: 'empty'`**: a blank preset for fully custom sets. Before this, a set with its own `build` but no matching preset fell back to the desert world and built it underneath. Found while making the Ravana Ep 1 test (four custom worlds: gorge, festival square + shrine cutaway, manuscript room, leaf map).
+
 ## 2.1.1 — Install anywhere (2026-12-15)
 - Install for every popular coding agent: `install.sh` / `install.ps1` (16 agents, user or project scope, link or copy, uninstall), INSTALL.md, Claude Code plugin + marketplace manifest, Gemini CLI extension, AGENTS.md / CLAUDE.md / GEMINI.md / Copilot instructions, release workflow that publishes the Claude upload zip.
 
